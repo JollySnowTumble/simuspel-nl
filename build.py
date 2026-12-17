@@ -5,6 +5,7 @@ import html, json, pathlib, re, shutil, sys
 ROOT = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 import art  # noqa: E402
+import beelden  # noqa: E402
 from content import ARTIKELEN, CATS  # noqa: E402
 
 SITE = "https://simuspel-nl.pages.dev"
@@ -16,7 +17,7 @@ e = html.escape
 CATNAAM = {c["slug"]: c["naam"] for c in CATS}
 
 
-def page(path, title, desc, body, nav="", ld=None, noindex=False):
+def page(path, title, desc, body, nav="", ld=None, noindex=False, img=None):
     lds = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or []))
     items = [("/", "Home"), ("/artikelen/", "Artikelen")] + [(f"/categorie/{c['slug']}/", c["naam"]) for c in CATS] + [("/over/", "Over")]
     menu = "".join(f'<a href="{h}"{" class=on" if nav == h else ""}>{t}</a>' for h, t in items)
@@ -35,9 +36,10 @@ def page(path, title, desc, body, nav="", ld=None, noindex=False):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{SITE}{path}">
+{f'<meta property="og:image" content="{img}">' if img else ''}
 <meta name="theme-color" content="#faf7f0">
 <link rel="icon" href="/img/logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/style.css?v=1">
+<link rel="stylesheet" href="/style.css?v=2">
 {lds}
 </head>
 <body>
@@ -50,6 +52,7 @@ def page(path, title, desc, body, nav="", ld=None, noindex=False):
 </main>
 <footer class="foot"><div class="wrap">
 <p>© 2026 {NAAM}. Alle merk- en spelnamen zijn eigendom van hun respectievelijke eigenaren.</p>
+<p class="small">Hay Day-afbeeldingen: {beelden.NOTICE_SC}</p>
 <p><a href="/over/">Over {NAAM}</a> · <a href="/privacy/">Privacy</a> · <a href="/sitemap.xml">Sitemap</a> · Netwerk: <a href="{MAIN}">SpelletjesHiHi</a></p>
 </div></footer>
 </body>
@@ -60,8 +63,13 @@ def page(path, title, desc, body, nav="", ld=None, noindex=False):
     f.write_text(doc, encoding="utf-8")
 
 
-def illu(a):
-    return f'<div class="art"><img src="/img/{a["art"]}.svg" alt="" width="800" height="420"></div>'
+def illu(a, lazy=True, links=False):
+    return (beelden.figuur(a.get("foto"), "art foto", lazy, links)
+            or f'<div class="art"><img src="/img/{a["art"]}.svg" alt="" width="800" height="420"></div>')
+
+
+def beeld_url(a):
+    return f'{SITE}/img/foto/{a["foto"]}.jpg' if a.get("foto") in beelden.OK else f'{SITE}/img/{a["art"]}.svg'
 
 
 def item(a, met_beeld=True):
@@ -88,6 +96,7 @@ def build():
     (OUT / "img" / "logo.svg").write_text(art.LOGO.replace('width="44" height="44" ', ""), encoding="utf-8")
     for naam in ("tractor_scene", "phone_scene", "browser_scene"):
         (OUT / "img" / f"{naam}.svg").write_text(getattr(art, naam)(), encoding="utf-8")
+    beelden.download(OUT / "img" / "foto")
 
     top, rest = ARTIKELEN[0], ARTIKELEN[1:]
     cats = "".join(f'<a class="cat" href="/categorie/{c["slug"]}/"><b>{e(c["naam"])}</b><span>{e(c["intro"])}</span></a>' for c in CATS)
@@ -119,20 +128,20 @@ def build():
 <div class="col ahead"><p class="crumb"><a href="/">Home</a> › <a href="/categorie/{a["cat"]}/">{e(CATNAAM[a["cat"]])}</a></p>
 <span class="kicker">{e(CATNAAM[a["cat"]])}</span><h1>{e(a["titel"])}</h1><p class="dek">{e(a["desc"])}</p>
 <p class="meta">Door de redactie van {NAAM} · {e(a["datum_nl"])} · {minuten(a)} min lezen · Feiten gecheckt op {e(a["datum_nl"])}</p>
-{illu(a)}</div>
+{illu(a, lazy=False, links=True)}</div>
 <div class="col"><nav class="toc" aria-label="Inhoud"><b>In dit artikel</b><ol>{toc}<li><a href="#bronnen">Bronnen</a></li></ol></nav>
-<div class="prose">{a["body"]}</div>
+<div class="prose">{beelden.vul(a["body"])}</div>
 {cta()}
 <section class="bron"><h2 id="bronnen">Bronnen</h2><p class="small">Gecontroleerd op {e(a["datum_nl"])}. Prijzen en functies kunnen later veranderen.</p><ol>{bron}</ol></section>
 </div></article>'''
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["titel"], "description": a["desc"],
-               "datePublished": a["datum"], "dateModified": a["datum"], "inLanguage": "nl", "image": f"{SITE}/img/{a['art']}.svg",
+               "datePublished": a["datum"], "dateModified": a["datum"], "inLanguage": "nl", "image": beeld_url(a),
                "author": {"@type": "Organization", "name": f"Redactie {NAAM}"}, "publisher": org,
                "mainEntityOfPage": f"{SITE}/artikel/{a['slug']}/", "citation": [u for _, u in a["bronnen"]]}]
-        page(f"/artikel/{a['slug']}/", a["seo_titel"], a["desc"], body, "", ld)
+        page(f"/artikel/{a['slug']}/", a["seo_titel"], a["desc"], body, "", ld, img=beeld_url(a))
 
     page("/over/", f"Over {NAAM}", "Wie is SimuSpel en hoe controleren we onze artikelen over simulatiegames?",
-         f'''<div class="col sec prose"><h1>Over {NAAM}</h1><p>{NAAM} schrijft in gewone taal over simulatiegames: van tractoren en oogsten tot steden bouwen en restaurants runnen. We zoeken eerst de feiten op bij de makers zelf, bij app-winkels en bij Steam, en zetten onder elk artikel een bronnenlijst.</p>
+         f'''<div class="col sec prose"><h1>Over {NAAM}</h1><p>{NAAM} schrijft in gewone taal over simulatiegames: van tractoren en oogsten tot steden bouwen en restaurants runnen. We zoeken eerst de feiten op bij de makers zelf, bij app-winkels en bij Steam, en zetten onder elk artikel een bronnenlijst. Afbeeldingen van spellen komen uit het persmateriaal of de fan kit van de maker; onder elke afbeelding staat van wie ze is.</p>
 <h2 id="netwerk">Netwerk</h2><p>{NAAM} hoort bij het netwerk van <a href="{MAIN}">SpelletjesHiHi</a>, waar je gratis browserspelletjes speelt. Dat staat duidelijk in elk artikel.</p></div>''', "/over/")
     page("/privacy/", f"Privacy – {NAAM}", "SimuSpel plaatst geen cookies en gebruikt geen tracking.",
          '<div class="col sec prose"><h1>Privacy</h1><p>SimuSpel plaatst geen cookies, toont geen advertenties en gebruikt geen analysediensten. De site wordt gehost door Cloudflare Pages, dat technische gegevens zoals je IP-adres verwerkt om pagina’s te leveren.</p><p>Klik je op een link naar een spel of app-winkel, dan geldt het privacybeleid van die site.</p></div>')
