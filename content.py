@@ -9,11 +9,12 @@ CATS = [
 NF = ' rel="nofollow noopener"'
 
 
-def spel(n, naam, alineas, fiche, links):
+def spel(n, naam, alineas, fiche, links, foto=None):
     tekst = "".join(f"<p>{p}</p>" for p in alineas)
     rijen = "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in fiche)
     bron = " · ".join(f'<a href="{u}"{NF if "poki.com" in u else ""}>{t}</a>' for t, u in links)
-    return f'<h3>{n}. {naam}</h3>{tekst}<div class="fiche"><dl>{rijen}<dt>Bron</dt><dd>{bron}</dd></dl></div>'
+    beeld = f"<!--foto:{foto}-->" if foto else ""
+    return f'<h3>{n}. {naam}</h3>{beeld}{tekst}<div class="fiche"><dl>{rijen}<dt>Bron</dt><dd>{bron}</dd></dl></div>'
 
 
 def tabel(kop, rijen):
@@ -41,7 +42,7 @@ FS_BODY = (
         "Er kwamen twee grote uitbreidingen uit: Highlands Fishing en Beans &amp; Alpacas, met een nieuwe kaart in Zuid-Amerika."],
         [("Maker", "GIANTS Software"), ("Verschenen", "12 november 2024"), ("Platform", "pc (Windows, macOS), PlayStation 5, Xbox Series X|S"),
          ("Spelers", "alleen of online samen"), ("Nederlands", "menu’s in het Nederlands")],
-        [("Steam", STEAM25), ("GIANTS Software", "https://www.giants-software.com/")])
+        [("Steam", STEAM25), ("GIANTS Software", "https://www.giants-software.com/")], "fs25-oogst")
     + spel(2, "Farming Simulator 26", [
         "Dit deel kwam op 19 mei 2026 uit voor Nintendo Switch en voor iPhone, iPad en Android. Je kiest uit twee nieuwe kaarten, Dawnridge en Harbruck: de ene ligt in Europa, de andere in Noord-Amerika. "
         "Er zijn meer dan 120 machines van merken als Case IH, John Deere en Fendt, 15 gewassen en dieren zoals koeien, schapen, kippen en geiten. Ook bosbouw zit erin.",
@@ -49,7 +50,7 @@ FS_BODY = (
         "Machines met GPS en betere uitleg in het spel maken het makkelijker om te beginnen."],
         [("Maker", "GIANTS Software"), ("Verschenen", "19 mei 2026"), ("Platform", "Nintendo Switch, iPhone, iPad, Android"),
          ("Nieuw", "uitdagingen met beloningen, nieuwe productieketens")],
-        [("Farming Simulator", FS + "678")])
+        [("Farming Simulator", FS + "678")], "fs26-zonnebloemen")
     + spel(3, "Farming Simulator: Signature Edition", [
         "Heb je een Nintendo Switch 2, dan is dit de versie om naar te kijken. De Signature Edition is gebaseerd op Farming Simulator 25. "
         "Je krijgt meer dan 400 machines van ruim 150 merken, waaronder Mercedes-Benz Trucks, 25 gewassen plus kasplanten en bomen, en drie kaarten in Europa, Noord-Amerika en Oost-Azië."],
@@ -61,13 +62,13 @@ FS_BODY = (
         "De Switch-versie heeft PEGI 3 en ondersteunt Nederlands. Je speelt hem alleen; er is op de Switch geen multiplayer."],
         [("Maker", "GIANTS Software"), ("Verschenen", "23 mei 2023"), ("Platform", "Nintendo Switch, iPhone, iPad, Android"),
          ("Leeftijd", "PEGI 3 (Switch)"), ("Nederlands", "ja, op de Switch")],
-        [("Nintendo", NIN23), ("Farming Simulator", FS + "471")])
+        [("Nintendo", NIN23), ("Farming Simulator", FS + "471")], "fs23-akker")
     + spel(5, "Farming Simulator 22", [
         "Ouder, maar in Nederland nog steeds veel gezocht. Farming Simulator 22 kwam in november 2021 uit en heeft meer dan 400 machines en werktuigen van ruim 100 merken. "
         "Je boert in Zuid-Frankrijk aan de Middellandse Zee, in het Amerikaanse Midwesten of in de Alpen. Je speelt alleen of online samen, ook met spelers op andere platforms."],
         [("Maker", "GIANTS Software"), ("Verschenen", "november 2021"), ("Platform", "pc (Steam)"),
          ("Spelers", "alleen of online samen, crossplay"), ("Nederlands", "menu’s in het Nederlands")],
-        [("Steam", STEAM22)])
+        [("Steam", STEAM22)], "fs22-oogst")
     + '<h2 id="kiezen">Welke Farming Simulator kies je?</h2>'
     + tabel(["Versie", "Platform", "Verschenen", "Kies deze als…"], [
         ["Farming Simulator 25", "pc, Mac, PS5, Xbox Series", "nov. 2024", "je de grootste, nieuwste versie wilt"],
@@ -170,7 +171,7 @@ WEB_BODY = (
 )
 
 ARTIKELEN = [
-    {"slug": "farming-simulator-welke-versie", "cat": "boerderij", "art": "tractor_scene",
+    {"slug": "farming-simulator-welke-versie", "cat": "boerderij", "art": "tractor_scene", "foto": "fs25-zaaien",
      "datum": "2026-12-17", "datum_nl": "17 december 2026",
      "seo_titel": "Farming Simulator 2026: welke versie kies je? FS22 t/m FS26",
      "titel": "Farming Simulator 22, 23, 25 en 26: welke versie past bij jou?",
@@ -180,7 +181,7 @@ ARTIKELEN = [
                  ("Farming Simulator 26 – farming-simulator.com", FS + "678"), ("Signature Edition – farming-simulator.com", FS + "642"),
                  ("Farming Simulator 23 – Nintendo", NIN23), ("Farming Simulator 23 – farming-simulator.com", FS + "471"),
                  ("Farming Simulator 22 – Steam", STEAM22)]},
-    {"slug": "gratis-boerderijspellen-telefoon", "cat": "boerderij", "art": "phone_scene",
+    {"slug": "gratis-boerderijspellen-telefoon", "cat": "boerderij", "art": "phone_scene", "foto": "hayday-kuikens",
      "datum": "2026-12-17", "datum_nl": "17 december 2026",
      "seo_titel": "Gratis boerderijspellen voor je telefoon: 5 bekende apps",
      "titel": "Gratis boerderijspellen voor je telefoon: 5 bekende apps op een rij",
