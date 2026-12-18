@@ -6,6 +6,7 @@ ROOT = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 import art  # noqa: E402
 import art_rijden  # noqa: E402
+import art_winkel  # noqa: E402
 import beelden  # noqa: E402
 from content import ARTIKELEN, CATS  # noqa: E402
 
@@ -100,6 +101,7 @@ def build():
     for naam in ("tractor_scene", "phone_scene", "browser_scene"):
         (OUT / "img" / f"{naam}.svg").write_text(getattr(art, naam)(), encoding="utf-8")
     (OUT / "img" / "stad_scene.svg").write_text(art_rijden.stad_scene(), encoding="utf-8")
+    (OUT / "img" / "winkel_scene.svg").write_text(art_winkel.winkel_scene(), encoding="utf-8")
     beelden.download(OUT / "img" / "foto")
 
     top, rest = ARTIKELEN[0], ARTIKELEN[1:]
