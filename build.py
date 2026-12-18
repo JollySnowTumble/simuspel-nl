@@ -5,6 +5,7 @@ import html, json, pathlib, re, shutil, sys
 ROOT = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 import art  # noqa: E402
+import art_rijden  # noqa: E402
 import beelden  # noqa: E402
 from content import ARTIKELEN, CATS  # noqa: E402
 
@@ -83,9 +84,10 @@ def minuten(a):
     return max(2, round(len(re.sub(r"<[^>]+>", " ", a["body"]).split()) / 200))
 
 
-def cta():
-    return (f'<aside class="cta"><p>Zin om meteen iets te spelen? Op SpelletjesHiHi vind je gratis spelletjes die direct in je browser werken.</p>'
-            f'<a class="btn" href="{MAIN}">Speel meer gratis spelletjes →</a></aside>')
+def cta(a=None):
+    tekst, knop = (a or {}).get("cta") or ("Zin om meteen iets te spelen? Op SpelletjesHiHi vind je gratis spelletjes die direct in je browser werken.",
+                                            "Speel meer gratis spelletjes →")
+    return f'<aside class="cta"><p>{tekst}</p><a class="btn" href="{MAIN}">{knop}</a></aside>'
 
 
 def build():
@@ -96,6 +98,7 @@ def build():
     (OUT / "img" / "logo.svg").write_text(art.LOGO.replace('width="44" height="44" ', ""), encoding="utf-8")
     for naam in ("tractor_scene", "phone_scene", "browser_scene"):
         (OUT / "img" / f"{naam}.svg").write_text(getattr(art, naam)(), encoding="utf-8")
+    (OUT / "img" / "stad_scene.svg").write_text(art_rijden.stad_scene(), encoding="utf-8")
     beelden.download(OUT / "img" / "foto")
 
     top, rest = ARTIKELEN[0], ARTIKELEN[1:]
@@ -131,7 +134,7 @@ def build():
 {illu(a, lazy=False, links=True)}</div>
 <div class="col"><nav class="toc" aria-label="Inhoud"><b>In dit artikel</b><ol>{toc}<li><a href="#bronnen">Bronnen</a></li></ol></nav>
 <div class="prose">{beelden.vul(a["body"])}</div>
-{cta()}
+{cta(a)}
 <section class="bron"><h2 id="bronnen">Bronnen</h2><p class="small">Gecontroleerd op {e(a["datum_nl"])}. Prijzen en functies kunnen later veranderen.</p><ol>{bron}</ol></section>
 </div></article>'''
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["titel"], "description": a["desc"],
@@ -148,9 +151,11 @@ def build():
     page("/404.html", f"Pagina niet gevonden – {NAAM}", "Deze pagina bestaat niet.",
          '<div class="col sec"><h1>Deze pagina bestaat niet</h1><p><a class="btn" href="/">Naar de homepage</a></p></div>', noindex=True)
 
-    paths = ["/", "/artikelen/"] + [f"/categorie/{c['slug']}/" for c in CATS] + [f"/artikel/{a['slug']}/" for a in ARTIKELEN] + ["/over/", "/privacy/"]
+    nieuw = max(a["datum"] for a in ARTIKELEN)
+    paths = ([(p, nieuw) for p in ["/", "/artikelen/"] + [f"/categorie/{c['slug']}/" for c in CATS]]
+             + [(f"/artikel/{a['slug']}/", a["datum"]) for a in ARTIKELEN] + [("/over/", nieuw), ("/privacy/", nieuw)])
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                    + "".join(f"  <url><loc>{SITE}{p}</loc><lastmod>2026-12-17</lastmod></url>\n" for p in paths) + "</urlset>\n", encoding="utf-8")
+                                    + "".join(f"  <url><loc>{SITE}{p}</loc><lastmod>{d}</lastmod></url>\n" for p, d in paths) + "</urlset>\n", encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
     print("OK:", len(paths), "pagina's,", len(ARTIKELEN), "artikelen")
 
