@@ -10,6 +10,7 @@ Rechten:
 - Supercell (Hay Day): Hay Day Fan Kit; gebruik volgens de Supercell Fan Content Policy,
   die een niet-officieel-melding verplicht (zie NOTICE_SC).
 - Taiwan Driver (ChiGames): schermafbeelding uit het spel, in de repo (static/), met bronvermelding.
+- 55 MAN (Sam Aoteman): officiële deelafbeelding van samaote.com, bijgesneden tot 600x337, in de repo (static/).
 """
 import html
 import re
@@ -38,6 +39,9 @@ FOTOS = {
     "taiwan-bezorger": dict(lokaal="static/taiwan-driver-bezorger.jpg", w=600, h=337,
                             bron=("Taiwan Driver-Car Racing X Sim © ChiGames, schermafbeelding", "https://apps.apple.com/app/id6695750963"),
                             alt="Een bezorger op een scooter met een groene bezorgbox in een straat in Taipei, in Taiwan Driver-Car Racing X Sim"),
+    "55man-azhe": dict(lokaal="static/55man-azhe.jpg", w=600, h=337,
+                       bron=("© Sam Aoteman, 55 MAN — Bubble Tea Simulator", "https://www.samaote.com/game/55man/"),
+                       alt="Je houdt een beker bubble tea vast terwijl collega Azhe voor de koelkast in zijn neus peutert, in 55 MAN — Bubble Tea Simulator"),
 }
 
 OK = set()
