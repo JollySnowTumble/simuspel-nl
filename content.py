@@ -6,6 +6,8 @@ CATS = [
      "intro": "Farming Simulator en andere boerderijspellen: zaaien, oogsten, dieren verzorgen en je bedrijf laten groeien."},
     {"slug": "rijden", "naam": "Rijden",
      "intro": "Rijsimulators en bezorgspellen: met auto, scooter of vrachtwagen de weg op, van stadsritten tot racen."},
+    {"slug": "winkel-restaurant", "naam": "Winkel en restaurant",
+     "intro": "Simulatiegames over een winkel, café of restaurant runnen: bestellingen aannemen, drankjes en gerechten maken en klanten tevreden houden."},
 ]
 
 NF = ' rel="nofollow noopener"'
@@ -259,7 +261,93 @@ TW_BODY = (
     "Ondanks aandachtspunten rond reclame en besturing biedt de gratis app veel afwisseling op mobiel of via een pc-emulator. Zo weet je precies wat je kunt verwachten voordat je aan je eerste rit begint.</p>"
 )
 
+MM_EN = "https://www.samaote.com/game/55man/"
+MM_ZH = "https://www.samaote.com/zh/game/55man/"
+MM_4G = "https://www.4gamers.com.tw/news/detail/84038/55-man-bubble-tea-simulator-free-web-game"
+MM_NOW = "https://www.nownews.com/news/6901593"
+
+MM_BODY = (
+    "<p>In 55 MAN Bubble Tea Simulator sta je om 15:00 uur achter de toonbank terwijl buiten 33 klanten wachten. "
+    "Je collega steekt geen vinger uit, dus in dit hectische winkelspel vang jij de hele rij op. "
+    "Hieronder lees je hoe het gratis browserspel werkt, hoe je het bestuurt en welke tips helpen.</p>"
+    '<h2 id="wat-is-het">Wat is 55 MAN — Bubble Tea Simulator?</h2>'
+    f"<p>55 MAN — Bubble Tea Simulator is een onafhankelijk simulatiespel van ontwikkelaar Sam Aoteman. Op {a_(MM_ZH, 'de Chinese spelpagina')} heet de game 《55男 一人手搖飲生存模擬器》 "
+    "(vertaling: “55 Man: overleven als enige medewerker in een bubble-teawinkel”). Het speelt zich af in een zaak voor Taiwanese bubble tea, waar je zelf achter de balie staat.</p>"
+    f"<p>Je kunt de game gratis spelen zonder downloaden via {a_(MM_EN, 'de officiële website van de maker')}. "
+    f"Volgens {a_(MM_4G, '4Gamers')} (17 december 2026) gebruikte de ontwikkelaar AI (GPT 6.3 Astra) bij het maken. Zoals {a_(MM_NOW, 'NOWnews')} meldt, maakt een plagende AI-stem de chaos compleet. "
+    f"Stemmen en ondertiteling zijn er volgens {a_(MM_EN, 'de officiële pagina')} in het Engels, Chinees (Taiwan), Japans en Koreaans, maar niet in het Nederlands.</p>"
+    '<h2 id="zo-speel-je">Zo speel je het spel</h2>'
+    "<p>In dit chaotische bubble tea spel schakel je razendsnel tussen drankjes maken en overleven achter de balie.</p>"
+    "<h3>Bestellingen aannemen en drankjes maken</h3>"
+    f"<p>Om 15:00 uur staan er 33 klanten buiten te wachten, volgens {a_(MM_EN, 'de officiële spelpagina')}. "
+    f"Volgens {a_(MM_4G, '4Gamers')} neem je elke bestelling aan, bereid je de drank volgens recept en stel je de zoetheid en hoeveelheid ijs in. Daarna sluit je de beker af en geef je die aan de klant.</p>"
+    "<h3>Collega Azhe</h3>"
+    f"<p>Je werkt samen met collega Azhe (阿哲), al heb je daar weinig aan. Hij peutert in zijn neus, scrolt op zijn telefoon en heeft vooral praatjes, melden {a_(MM_4G, '4Gamers')} en {a_(MM_NOW, 'NOWnews')}. "
+    f"Op {a_(MM_ZH, 'de Chinese spelpagina')} hangt hij bij de koelkast en vraagt hij je zelfs een drankje voor hem te maken. Halverwege de dienst gaat hij er bovendien even tussenuit. "
+    f"Gooi je iets naar hem, dan werkt hij volgens {a_(MM_4G, '4Gamers')} 15 seconden mee.</p>"
+    "<h3>Je sanity en gooien</h3>"
+    f"<p>Hoe hoger de druk in dit winkelspel, hoe verder je sanity-meter zakt. Wordt het je even te veel, dan biedt het spel volgens {a_(MM_4G, '4Gamers')} een grappige uitlaatklep: "
+    "je kunt drankjes gooien naar Azhe of rechtstreeks naar een klant.</p>"
+    "<h3>Negen eindes</h3>"
+    f"<p>Jouw keuzes achter de balie bepalen hoe de werkdag afloopt. Volgens {a_(MM_4G, '4Gamers')} heeft deze bubble tea simulator 9 verschillende eindes. "
+    "Voorbeelden zijn 「我不幹了」 (vertaling: “Ik stop ermee”) en 「一星傳奇」 (vertaling: “Eénsterrenlegende”).</p>"
+    '<h2 id="besturing">Besturing op telefoon en computer</h2>'
+    f"<p>Je speelt 55 MAN Bubble Tea Simulator in de browser op telefoon of computer. De knoppen staan op {a_(MM_EN, 'de officiële website')}:</p>"
+    "<h3>Op je telefoon</h3><ul>"
+    "<li><b>Joystick links:</b> bewegen.</li><li><b>Over het scherm vegen:</b> rondkijken.</li>"
+    "<li><b>Gele knop aantikken:</b> bestelling aannemen, dichterbij komen of een actie uitvoeren.</li>"
+    "<li><b>Ingedrukt houden:</b> thee schenken.</li><li><b>“Throw” aantikken:</b> het voorwerp in je hand gooien.</li></ul>"
+    "<h3>Op pc</h3><ul>"
+    "<li><b>WASD:</b> bewegen.</li><li><b>Muis:</b> rondkijken.</li><li><b>E (twee keer drukken):</b> bestelling aannemen.</li>"
+    "<li><b>Q (ingedrukt houden):</b> dichter bij de bereidingsbalie komen.</li><li><b>Linkermuisknop:</b> acties uitvoeren.</li>"
+    "<li><b>Rechtermuisknop:</b> gooien.</li><li><b>Spatiebalk:</b> de beker schudden.</li><li><b>Esc:</b> pauzeren.</li></ul>"
+    f"<p>Volgens {a_(MM_4G, '4Gamers')} werkt de virtuele joystick op een telefoon nog niet heel soepel. Wil je bestellingen foutloos verwerken, dan speelt een computer prettiger.</p>"
+    '<h2 id="tips">Tips voor beginners</h2>'
+    "<p>Met deze korte tips houd je de drukte in 55 MAN Bubble Tea Simulator beter onder controle:</p><ul>"
+    "<li><b>Kies bij voorkeur voor een pc.</b> Muis en toetsenbord werken nauwkeuriger dan de virtuele joystick op je telefoon.</li>"
+    "<li><b>Gooi op tijd iets naar Azhe.</b> Eén worp zet hem 15 seconden aan het werk, handig voordat hij met pauze vertrekt.</li>"
+    "<li><b>Controleer zoetheid en ijs.</b> Check het recept, het suikerniveau en het ijs voordat je de beker afsluit.</li>"
+    "<li><b>Let op je sanity-meter.</b> Hoe hoger de druk, hoe verder je sanity zakt.</li>"
+    "<li><b>Speel opnieuw voor alle 9 eindes.</b> Probeer gerust andere keuzes uit om te zien welke aflopen je nog mist.</li></ul>"
+    '<h2 id="voor-en-nadelen">Voor- en nadelen</h2>'
+    "<p>Deze simulator biedt snelle humor, maar kent ook duidelijke minpunten.</p>"
+    + tabel(["Voordelen", "Nadelen"], [
+        [f"Gratis spelen zonder downloaden op {a_(MM_EN, 'de site van Sam Aoteman')}.", "Geen Nederlands beschikbaar (alleen Engels, Chinees, Japans en Koreaans)."],
+        ["Komische opzet met 33 klanten, Azhe en een plagende AI-stem.", f"De virtuele joystick op mobiel voelt volgens {a_(MM_4G, '4Gamers')} nog niet soepel aan."],
+        ["9 verschillende eindes moedigen opnieuw spelen aan.", "Hoge werkdruk, zeker zodra Azhe halverwege met pauze gaat."]])
+    + '<h2 id="faq">Veelgestelde vragen</h2>'
+    "<h3>Is het gratis?</h3>"
+    f"<p>Ja, 55 MAN Bubble Tea Simulator is een gratis browserspel. Je speelt het zonder kosten op {a_(MM_EN, 'de website van Sam Aoteman')}.</p>"
+    "<h3>Moet ik iets downloaden?</h3>"
+    "<p>Nee, installeren is niet nodig. Dit bubble tea spel draait direct in de webbrowser op je telefoon of computer.</p>"
+    "<h3>Kan ik het op mijn telefoon spelen?</h3>"
+    f"<p>Ja, via de mobiele browser met virtuele knoppen. Wel geeft {a_(MM_4G, '4Gamers')} aan dat de joystick op mobiel nog niet soepel loopt en dat een pc beter werkt voor perfecte bestellingen.</p>"
+    "<h3>Is er een Nederlandse versie?</h3>"
+    f"<p>Nee, er is geen Nederlands. Volgens {a_(MM_EN, 'de officiële pagina')} zijn stemmen en ondertiteling alleen beschikbaar in het Engels, Chinees (Taiwan), Japans en Koreaans.</p>"
+    "<h3>Hoeveel eindes zijn er?</h3>"
+    f"<p>Volgens {a_(MM_4G, '4Gamers')} telt het spel 9 verschillende eindes. Voorbeelden zijn 「我不幹了」 (vertaling: “Ik stop ermee”) en 「一星傳奇」 (vertaling: “Eénsterrenlegende”).</p>"
+    "<h3>Wie heeft het gemaakt?</h3>"
+    f"<p>De game is ontwikkeld door de onafhankelijke maker Sam Aoteman. Volgens {a_(MM_4G, '4Gamers')} (17 december 2026) maakte hij daarbij gebruik van AI (GPT 6.3 Astra).</p>"
+    '<h2 id="vergelijkbaar">Vergelijkbare spellen</h2>'
+    "<p>Smaakt deze chaos rond Taiwanese bubble tea naar meer? Dan zijn deze titels op Steam ook leuk om te bekijken:</p><ul>"
+    "<li><b>Boba Tea Shop Simulator</b> – een simulatiespel van NEMESOFT op Steam waarin je bubble tea maakt en je eigen winkel inricht.</li>"
+    "<li><b>Boba Cafe Simulator</b> – een game op Steam die je solo of online met maximaal 8 spelers speelt.</li>"
+    "<li><b>Bubble Tea Simulator</b> – een titel van CodeSensus Games, sinds 4 december 2026 in Early Access op Steam, met co-op voor maximaal 6 spelers.</li></ul>"
+    "<p>55 MAN Bubble Tea Simulator maakt van een middagdienst een hilarische strijd met 33 klanten en een luie collega. "
+    "Omdat de game gratis in je browser op de website van de maker draait, start je binnen enkele seconden. Pak bij voorkeur je muis en toetsenbord en ontdek welk van de 9 eindes jij haalt.</p>"
+)
+
 ARTIKELEN = [
+    {"slug": "55-man-bubble-tea-simulator", "cat": "winkel-restaurant", "art": "winkel_scene",
+     "datum": "2026-12-18", "datum_nl": "18 december 2026",
+     "seo_titel": "55 MAN Bubble Tea Simulator: overleef de middagdrukte",
+     "titel": "55 MAN — Bubble Tea Simulator: zo overleef je de middagdrukte",
+     "desc": "Gratis in je browser: in 55 MAN Bubble Tea Simulator help je 33 klanten terwijl collega Azhe niets doet. Besturing, tips, eindes en veelgestelde vragen.",
+     "body": MM_BODY,
+     "cta": ("Zin om nog meer gratis kook- en winkelspelletjes direct in je browser te spelen, zonder te downloaden?",
+             "Ontdek meer gratis browserspellen op SpelletjesHiHi →"),
+     "bronnen": [("Officiële website (Engels) – Sam Aoteman", MM_EN), ("Officiële website (Chinees) – Sam Aoteman", MM_ZH),
+                 ("4Gamers – artikel over 55 MAN — Bubble Tea Simulator", MM_4G), ("NOWnews – nieuwsbericht over 55 MAN — Bubble Tea Simulator", MM_NOW)]},
     {"slug": "taiwan-driver-car-racing-x-sim", "cat": "rijden", "art": "stad_scene", "foto": "taiwan-bezorger",
      "datum": "2026-12-18", "datum_nl": "18 december 2026",
      "seo_titel": "Taiwan Driver: complete gids en tips voor deze mobiele game",
