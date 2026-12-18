@@ -27,6 +27,7 @@ def page(path, title, desc, body, nav="", ld=None, noindex=False, img=None):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="JbUV_dt0MOnE2t2debjHIx19GM4H_cSY7Qv_d1b9v8I" />
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 {'<meta name="robots" content="noindex">' if noindex else ''}
