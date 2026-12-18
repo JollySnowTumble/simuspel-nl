@@ -4,6 +4,8 @@
 CATS = [
     {"slug": "boerderij", "naam": "Boerderij",
      "intro": "Farming Simulator en andere boerderijspellen: zaaien, oogsten, dieren verzorgen en je bedrijf laten groeien."},
+    {"slug": "rijden", "naam": "Rijden",
+     "intro": "Rijsimulators en bezorgspellen: met auto, scooter of vrachtwagen de weg op, van stadsritten tot racen."},
 ]
 
 NF = ' rel="nofollow noopener"'
@@ -170,7 +172,104 @@ WEB_BODY = (
         ["Idle Farming Business", "idle, weinig klikken", "klikken en slepen", "pc, telefoon, tablet"]])
 )
 
+TW_APP = "https://apps.apple.com/app/id6695750963"
+TW_NEWS = "https://www.taiwannews.com.tw/news/5945665"
+TW_BS = "https://www.bluestacks.com/apps/racing/taiwan-driver-car-racing-x-sim-on-pc.html"
+TW_MUMU = "https://www.mumuplayer.com/games/taiwan-driver-car-racing-x-sim-on-pc.html"
+
+
+def a_(u, t):
+    return f'<a href="{u}">{t}</a>'
+
+
+TW_BODY = (
+    "<p>Taiwan Driver-Car Racing X Sim is een mobiel bezorgspel waarin je met een auto, motor of scooter door de straten van Taipei rijdt. "
+    "In deze rijsimulator verdien je geld met afhaalmaaltijden bezorgen, maar je kunt ook vrij rondrijden en racen. "
+    "Hieronder lees je hoe het spel werkt, op welke apparaten het draait en welke tips handig zijn voor beginners.</p>"
+    '<h2 id="wat-is-het">Wat is Taiwan Driver?</h2>'
+    f"<p>De game is gemaakt door ChiGames, ook bekend als Chi-Chi Games, en staat in de App Store op naam van Huai-Chih Hsiao, zo blijkt uit {a_(TW_APP, 'de officiële App Store-pagina')}. "
+    f"Taiwan Driver verscheen eind september 2024 in de App Store, met versie 1.0 op 20 september 2024. Op 2 oktober 2024 had de Android-versie op Google Play al ruim 100.000 downloads bereikt, meldde {a_(TW_NEWS, 'Taiwan News')}.</p>"
+    f"<p>De spelwereld is gebaseerd op het district Wanhua in Taipei. Je rijdt er langs herkenbare locaties zoals de Longshan Temple, Huaxi Street en de Monga Night Market, volgens {a_(TW_APP, 'de spelbeschrijving in de App Store')}. "
+    f"Volgens {a_(TW_NEWS, 'Taiwan News')} is de kaart wel een stuk kleiner dan die van de bekende GTA-games.</p>"
+    f"<p>Het spel ontstond na een eerder bezorgspel met vergelijkbare gameplay in het Japanse Osaka. Volgens {a_(TW_APP, 'de App Store-vermelding')} is de app gratis te downloaden voor spelers vanaf 9+ jaar, met optionele in-app aankopen. "
+    "Dezelfde ontwikkelaar maakte ook Japan Postman Moto Simulator en Japan Taxi Simulator: Driving.</p>"
+    '<h2 id="zo-speel-je">Zo speel je het spel</h2>'
+    "<p>In Taiwan Driver kies je zelf hoe je speelt. Je wisselt bezorgritten eenvoudig af met vrij verkennen en snellere uitdagingen.</p>"
+    "<h3>Bezorgen</h3>"
+    f"<p>Het bezorgen van afhaalmaaltijden vormt een belangrijk onderdeel van de game. Volgens {a_(TW_NEWS, 'Taiwan News')} breng je onder andere stinky tofu en Taiwanese snacks rond om geld te verdienen. "
+    "Je kunt achter het stuur van een auto kruipen of juist gaan scooter rijden. Elke afgeronde bestelling levert budget op voor nieuwe aankopen.</p>"
+    "<h3>Vrij rondrijden</h3>"
+    "<p>Wil je zonder tijdsdruk de stad verkennen, dan kun je vrij door de wijk Wanhua toeren. Je komt langs de Longshan Temple, Huaxi Street en de Monga Night Market terwijl het overige verkeer doorgaat. "
+    f"Volgens {a_(TW_APP, 'de spelbeschrijving in de App Store')} bestaat het AI-verkeer uit bussen, taxi’s en vrachtwagens. Daardoor blijft het opletten op de weg, ook al is de kaart compact.</p>"
+    "<h3>Rally en bergwegen</h3>"
+    f"<p>Naast de stadsritten heeft Taiwan Driver Car Racing X Sim ook een sportievere kant. Op de rally- en bergwegen draait het om snelheid en bochtenwerk, inclusief driftuitdagingen, zoals vermeld op {a_(TW_APP, 'de App Store-pagina')}. "
+    "Daarmee combineert het spel een luchtig racespel en autospel met ontspannen bezorgritten.</p>"
+    "<h3>Geld, upgrades en je huis</h3>"
+    f"<p>Het verdiende geld kun je op meerdere manieren inzetten. Zo kun je je voertuigen upgraden en aanpassen, blijkt uit {a_(TW_APP, 'de officiële spelinformatie')}. "
+    "Daarnaast kun je met je inkomsten meubels kopen om je eigen huis in te richten. Wie sneller wil uitbreiden, ziet in de winkel ook losse muntpakketten als in-app aankoop.</p>"
+    '<h2 id="besturing">Besturing op telefoon en computer</h2>'
+    "<p>De game is ontwikkeld als mobiele app voor iOS en Android, maar laat zich ook op een computer gebruiken. Hoe de knoppen en toetsen precies zijn ingedeeld, is afhankelijk van je apparaat of emulator.</p>"
+    "<h3>Op je telefoon of tablet</h3>"
+    "<p>Op een iPhone of iPad met iOS 12 of nieuwer, of op een Android-toestel, bestuur je de game via aanraakknoppen op het scherm. "
+    f"Volgens {a_(TW_APP, 'de versiegeschiedenis in de App Store')} voegde versie 1.6 een aparte springknop toe. Een vast knoppenschema wordt door de ontwikkelaar niet gedeeld, dus de indeling kan per apparaat verschillen.</p>"
+    "<h3>Op pc of Mac</h3>"
+    f"<p>Wil je Taiwan Driver spelen op pc, dan kun je de Android-versie starten via een Android-emulator. Zowel {a_(TW_BS, 'BlueStacks')} als {a_(TW_MUMU, 'MuMuPlayer')} biedt ondersteuning om de app op een computer te draaien. "
+    f"Beide emulators laten je zelf toetsen instellen, waarbij de precieze bediening afhangt van je apparaat of emulator. Heb je een Mac met een M1-chip of nieuwer, dan kun je de app downloaden via {a_(TW_APP, 'de App Store')}, "
+    "al geeft Apple daarbij aan dat het spel niet is geverifieerd voor macOS.</p>"
+    '<h2 id="tips">Tips voor beginners</h2>'
+    "<p>Ga je voor het eerst aan de slag met Taiwan Driver? Deze praktische tips helpen je op weg in dit mobiele autospel:</p><ul>"
+    "<li><b>Leer eerst de wijk Wanhua kennen.</b> Rijd eerst rustig rond bij de Longshan Temple, Huaxi Street en de Monga Night Market om de routes te herkennen.</li>"
+    "<li><b>Let goed op het AI-verkeer.</b> Bussen, taxi’s en vrachtwagens rijden steeds door de straten, dus rem op tijd bij drukke kruispunten.</li>"
+    "<li><b>Wissel af tussen autorijden en scooter rijden.</b> Probeer beide voertuigtypen om te merken wat voor jou het prettigst stuurt bij bezorgingen en vrije ritten.</li>"
+    "<li><b>Begin met bezorgen voor je de bergwegen opzoekt.</b> Met afhaalmaaltijden verdien je geld voor upgrades voordat je rally’s en driftuitdagingen start.</li>"
+    "<li><b>Wen rustig aan de besturing.</b> Begin met een paar kalme ritten om het rijgevoel te leren kennen en test ook de springknop die in versie 1.6 is toegevoegd.</li>"
+    "<li><b>Stel op de computer eerst je eigen toetsen in.</b> Speel je via BlueStacks of MuMuPlayer, loop dan eerst de emulatorinstellingen na voordat je drukke ritten begint.</li></ul>"
+    '<h2 id="voor-en-nadelen">Voor- en nadelen</h2>'
+    "<p>Zoals veel gratis mobiele games combineert Taiwan Driver sterke kanten met een paar duidelijke aandachtspunten uit reviews en nieuwsberichten.</p>"
+    + tabel(["Voordelen", "Nadelen"], [
+        ["Gratis te downloaden op iOS (iOS 12+) en Android.",
+         f"Veel reclame bij de lancering; de update van 2 oktober 2024 verminderde dit deels volgens {a_(TW_NEWS, 'Taiwan News')}. Reclamevrij spelen vereist het “NoADS”-pakket (6,99 dollar in de Amerikaanse App Store; in Nederland kan de prijs in euro afwijken)."],
+        ["Afwisseling tussen bezorgen, vrij rondrijden, rally’s en driftuitdagingen.", "Sommige spelers klagen in reviews in de App Store over de camerahoek en het rijgevoel."],
+        ["Herkenbare locaties in Wanhua, zoals de Longshan Temple, Huaxi Street en de Monga Night Market.", "De kaart is een stuk kleiner dan in grote openwereldgames zoals GTA."],
+        ["Voertuigen upgraden, aanpassen en je huis inrichten met meubels.", f"Op Mac-modellen met M1-chip of nieuwer is de app volgens {a_(TW_APP, 'de App Store')} niet geverifieerd voor macOS."]])
+    + '<h2 id="faq">Veelgestelde vragen</h2>'
+    "<h3>Is het spel gratis?</h3>"
+    f"<p>Ja, je downloadt Taiwan Driver gratis op iOS en Android. De app heeft wel in-app aankopen, waaronder muntpakketten en een pakket zonder reclame, zo staat op {a_(TW_APP, 'de App Store-pagina')}. Je kunt dus kosteloos beginnen.</p>"
+    "<h3>Kan ik het op pc spelen?</h3>"
+    f"<p>Een aparte Windows-versie is er niet, maar je kunt de Android-app wel spelen op pc via een emulator zoals {a_(TW_BS, 'BlueStacks')} of {a_(TW_MUMU, 'MuMuPlayer')}. "
+    "Op een Mac met een M1-chip of nieuwer is de app via de App Store te downloaden, al is deze niet geverifieerd voor macOS.</p>"
+    "<h3>Kan ik het in de browser spelen?</h3>"
+    "<p>Nee, Taiwan Driver is een mobiele app voor iOS en Android en geen browserspel. Je start de game dus niet rechtstreeks in je browser. "
+    f"Zoek je een rijgame die je direct zonder downloaden online speelt, bekijk dan het aanbod op {a_('https://spelletjeshihi.com/', 'SpelletjesHiHi')}.</p>"
+    "<h3>Voor welke leeftijd is deze rijsimulator geschikt?</h3>"
+    f"<p>In {a_(TW_APP, 'de App Store')} heeft het spel een leeftijdsclassificatie van 9+. De focus ligt op rondrijden, bezorgen en racen. Houd als ouder wel rekening met advertenties en optionele in-app aankopen.</p>"
+    "<h3>Hoe haal je de reclame weg?</h3>"
+    f"<p>Bij de lancering zaten er veel reclames in de game, al bracht een update op 2 oktober 2024 dat volgens {a_(TW_NEWS, 'Taiwan News')} deels terug. "
+    f"Volledig reclamevrij spelen kan via het in-app pakket “NoADS” (6,99 dollar in de Amerikaanse App Store; in Nederland kan de prijs in euro afwijken), zoals vermeld op {a_(TW_APP, 'de App Store-pagina')}.</p>"
+    "<h3>Wie heeft de game gemaakt?</h3>"
+    f"<p>De game is ontwikkeld door ChiGames (Chi-Chi Games) en staat in {a_(TW_APP, 'de App Store')} onder het account Huai-Chih Hsiao. "
+    "Dezelfde ontwikkelaar maakte ook Japan Postman Moto Simulator en Japan Taxi Simulator: Driving. Taiwan Driver volgt op een eerder bezorgspel van dezelfde makers dat zich in Osaka afspeelt.</p>"
+    '<h2 id="vergelijkbaar">Vergelijkbare spellen</h2>'
+    "<p>Spreekt de combinatie van bezorgen, vrij rondrijden en stadsverkeer je aan? Dan passen deze bestaande games goed in hetzelfde straatje:</p><ul>"
+    "<li><b>Japan Postman Moto Simulator</b> – een andere titel van ChiGames waarin je op een motor bezorgwerk doet in een Japanse omgeving.</li>"
+    "<li><b>Japan Taxi Simulator: Driving</b> – eveneens van ChiGames, maar hier rijd je als taxichauffeur door Japanse straten.</li>"
+    "<li><b>Crazy Taxi</b> – een bekende klassieke stadsgame waarin je passagiers zo vlot mogelijk door druk verkeer vervoert.</li>"
+    "<li><b>Euro Truck Simulator 2</b> – een uitgebreide rijsimulator voor de computer waarin je vrachten aflevert en met je inkomsten je eigen wagenpark uitbouwt.</li></ul>"
+    "<p>Taiwan Driver brengt bezorgen, vrij rondrijden en een luchtig racespel samen in een herkenbare wijk van de Taiwanese hoofdstad. "
+    "Ondanks aandachtspunten rond reclame en besturing biedt de gratis app veel afwisseling op mobiel of via een pc-emulator. Zo weet je precies wat je kunt verwachten voordat je aan je eerste rit begint.</p>"
+)
+
 ARTIKELEN = [
+    {"slug": "taiwan-driver-car-racing-x-sim", "cat": "rijden", "art": "stad_scene",
+     "datum": "2026-12-18", "datum_nl": "18 december 2026",
+     "seo_titel": "Taiwan Driver: complete gids en tips voor deze mobiele game",
+     "titel": "Taiwan Driver-Car Racing X Sim: zo speel je deze rijsimulator",
+     "desc": "Bezorgen, vrij rondrijden en racen in Taipei: zo werkt Taiwan Driver-Car Racing X Sim, zo speel je op telefoon of pc, plus tips en veelgestelde vragen.",
+     "body": TW_BODY,
+     "cta": ("Liever direct racen en rijden zonder iets te downloaden? Ontdek gratis online rij- en racespellen die je meteen in je browser speelt op SpelletjesHiHi.",
+             "Speel gratis op SpelletjesHiHi →"),
+     "bronnen": [("App Store – Taiwan Driver-Car Racing X Sim", TW_APP), ("Taiwan News – artikel over Taiwan Driver", TW_NEWS),
+                 ("BlueStacks – Taiwan Driver-Car Racing X Sim op pc", TW_BS), ("MuMuPlayer – Taiwan Driver-Car Racing X Sim op pc", TW_MUMU)]},
     {"slug": "farming-simulator-welke-versie", "cat": "boerderij", "art": "tractor_scene", "foto": "fs25-zaaien",
      "datum": "2026-12-17", "datum_nl": "17 december 2026",
      "seo_titel": "Farming Simulator 2026: welke versie kies je? FS22 t/m FS26",
