@@ -260,7 +260,7 @@ TW_BODY = (
 )
 
 ARTIKELEN = [
-    {"slug": "taiwan-driver-car-racing-x-sim", "cat": "rijden", "art": "stad_scene",
+    {"slug": "taiwan-driver-car-racing-x-sim", "cat": "rijden", "art": "stad_scene", "foto": "taiwan-bezorger",
      "datum": "2026-12-18", "datum_nl": "18 december 2026",
      "seo_titel": "Taiwan Driver: complete gids en tips voor deze mobiele game",
      "titel": "Taiwan Driver-Car Racing X Sim: zo speel je deze rijsimulator",
