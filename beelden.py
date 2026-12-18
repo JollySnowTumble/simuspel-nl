@@ -9,6 +9,7 @@ Rechten:
 - GIANTS Software: screenshots uit het GIANTS Press Center (press.giants-software.com), persmateriaal.
 - Supercell (Hay Day): Hay Day Fan Kit; gebruik volgens de Supercell Fan Content Policy,
   die een niet-officieel-melding verplicht (zie NOTICE_SC).
+- Taiwan Driver (ChiGames): schermafbeelding uit het spel, in de repo (static/), met bronvermelding.
 """
 import html
 import re
@@ -34,6 +35,9 @@ FOTOS = {
                        w=600, h=337, bron=GIANTS, alt="Een maaidorser lost graan in een vrachtwagen in Farming Simulator 22"),
     "hayday-kuikens": dict(url="https://media.ffycdn.net/eu/supercell/5Yqs5qw7N9F6DAwLT5Hc.png?width=1400",
                            w=1400, h=788, bron=SC, notice=NOTICE_SC, alt="Kuikens bij een kippenhok op de boerderij, illustratie uit Hay Day"),
+    "taiwan-bezorger": dict(lokaal="static/taiwan-driver-bezorger.jpg", w=600, h=337,
+                            bron=("Taiwan Driver-Car Racing X Sim © ChiGames, schermafbeelding", "https://apps.apple.com/app/id6695750963"),
+                            alt="Een bezorger op een scooter met een groene bezorgbox in een straat in Taipei, in Taiwan Driver-Car Racing X Sim"),
 }
 
 OK = set()
@@ -45,6 +49,10 @@ def download(outdir):
     outdir.mkdir(parents=True, exist_ok=True)
     for key, f in FOTOS.items():
         try:
+            if f.get("lokaal"):
+                (outdir / f"{key}.jpg").write_bytes((pathlib.Path(__file__).parent / f["lokaal"]).read_bytes())
+                OK.add(key)
+                continue
             req = urllib.request.Request(f["url"], headers={"User-Agent": "SimuSpel-build/1.0"})
             with urllib.request.urlopen(req, timeout=30) as r:
                 data, ctype = r.read(), r.headers.get("Content-Type", "")
