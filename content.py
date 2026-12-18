@@ -338,7 +338,7 @@ MM_BODY = (
 )
 
 ARTIKELEN = [
-    {"slug": "55-man-bubble-tea-simulator", "cat": "winkel-restaurant", "art": "winkel_scene",
+    {"slug": "55-man-bubble-tea-simulator", "cat": "winkel-restaurant", "art": "winkel_scene", "foto": "55man-azhe",
      "datum": "2026-12-18", "datum_nl": "18 december 2026",
      "seo_titel": "55 MAN Bubble Tea Simulator: overleef de middagdrukte",
      "titel": "55 MAN — Bubble Tea Simulator: zo overleef je de middagdrukte",
