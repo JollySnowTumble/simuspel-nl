@@ -8,6 +8,8 @@ CATS = [
      "intro": "Rijsimulators en bezorgspellen: met auto, scooter of vrachtwagen de weg op, van stadsritten tot racen."},
     {"slug": "winkel-restaurant", "naam": "Winkel en restaurant",
      "intro": "Simulatiegames over een winkel, café of restaurant runnen: bestellingen aannemen, drankjes en gerechten maken en klanten tevreden houden."},
+    {"slug": "arcade", "naam": "Arcade",
+     "intro": "Arcade- en behendigheidsspellen voor tussendoor: rennen, springen en levels halen, direct in je browser."},
 ]
 
 NF = ' rel="nofollow noopener"'
@@ -337,7 +339,54 @@ MM_BODY = (
     "Omdat de game gratis in je browser op de website van de maker draait, start je binnen enkele seconden. Pak bij voorkeur je muis en toetsenbord en ontdek welk van de 9 eindes jij haalt.</p>"
 )
 
+KR_SPEL = "https://spelletjeshihi.com/spel/rendieren-redden/"
+KR_BODY = (
+    '<p><a href="https://spelletjeshihi.com/spel/rendieren-redden/">Kerstman Rendieren Redden</a> is een gratis kerstspel van SpelletjesHiHi waarin je als de Kerstman 5 cadeaus per level bezorgt om alle 9 opgesloten rendieren te bevrijden. Je speelt dit platformspel in je eentje, direct in je browser en zonder download of account. Het hoort bij de genres Arcade en Behendigheid en draait op computer en telefoon, op een staand of liggend scherm. Ideaal voor iedereen die graag kerstman spelletjes speelt.</p>'
+    '<h2 id="doel">Het doel van Kerstman Rendieren Redden en alle 9 rendieren</h2>'
+    '<p>Als de Kerstman ren je over daken, ophaalbruggen en bevroren grachten. Het spel heeft 9 levels met elk 5 cadeaus en 1 opgesloten rendier, dus 45 cadeaus in totaal. Pas als alle 5 cadeaus bezorgd zijn, gaat de kooi open.</p>'
+    '<p>Je bevrijdt de <a href="https://spelletjeshihi.com/blog/hoe-heten-de-rendieren-van-de-kerstman/">rendieren van de Kerstman</a> op volgorde: Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donder, Blitzen en Rudolph. Elk gered rendier trekt de slee naar het volgende level. Na level 9 vliegen ze samen naar huis.</p>'
+    '<p>Elk level heeft een eigen sfeer: molendaken bij zonsopkomst, bevroren sluizen, de notenkrakerfabriek en vuurwerk op het plein. Het level van Rudolph is een mistige kerstavond, waar je zijn rode licht volgt tot aan de slee.</p>'
+    '<h2 id="besturing">Besturing op computer en telefoon</h2>'
+    '<p>Op toetsenbord en aanraakscherm heb je de besturing zo onder de knie.</p>'
+    + tabel(['Actie', 'Computer', 'Telefoon'], [
+        ['Lopen', 'A / D of ← / →', '◀ ▶'],
+        ['Springen', 'W, ↑ of spatiebalk', '▲'],
+        ['Klimmen', '↑', '▲'],
+        ['Loslaten of langs een touw zakken', 'S of ↓', '▼'],
+        ['Level opnieuw starten', 'R', '↻'],
+        ['Pauzeren', 'Esc of P', '❚❚'],
+    ])
+    + '<p>Val je? Dan herstart je bij de laatst aangeraakte lantaarn of aan het begin van het level, en blijven je bezorgde cadeaus bewaard. Met R of ↻ begin je het hele level opnieuw, inclusief de cadeaus.</p>'
+    '<h2 id="gevaren">Bruggen, hendels en gevaren onderweg overwinnen</h2>'
+    '<p>Om elk cadeau te bereiken gebruik je de omgeving slim. Duw rechtopstaande ophaalbruggen vooruit zodat ze over de gracht zakken, en haal gouden hendels over voor sluisdeuren of liften. Schuif kratten of houten sleeën op drukplaten, pak dakranden vast om omhoog te klimmen, en klim en slinger via touwen naar de overkant. Vuurwerktonnen schieten de Kerstman hoog de lucht in.</p>'
+    '<p>Onderweg kom je meer gevaren tegen dan bij rustige kerstspelletjes. Pas op voor koud grachtenwater, ijsstekels, zagen, vallende ijspegels, slingers met stekels en krakend ijs. In latere levels komen daar notenkrakerpersen en rollende sneeuwballen bij. Kijk bij lastige stukken kort naar het ritme voordat je springt.</p>'
+    '<h2 id="sterren">Zo haal je 3 sterren in Kerstman Rendieren Redden</h2>'
+    '<p>Na elk level krijg je sterren, en je voortgang blijft bewaard op je eigen apparaat. Je scoort 3 sterren als je het level haalt zonder te vallen óf binnen de vastgestelde tijd. Anders krijg je 2 sterren.</p>'
+    '<p>Daarbij helpt KERST-FEEST RUSH enorm. De balk loopt vol wanneer je cadeaus bezorgt of rakelings langs gevaren gaat. Een volle balk geeft 5 seconden lang extra kracht: je rent sneller, springt hoger, stuitert omhoog op stekels en zagen en breekt sneeuwballen. Alleen water en diepe afgronden blijven gevaarlijk.</p>'
+    '<p>Met deze 5 tips pak je sneller 3 sterren:</p>'
+    '<ol><li><b>Check de cadeauteller boven in beeld:</b> zo zie je direct hoeveel cadeaus er nog liggen en ren je niet te vroeg naar de kooi.</li><li><b>Blokkeer notenkrakerpersen slim:</b> duw een krat of houten slee onder een pers zodat die niet helemaal omlaag kan, en ren door zodra de pers omhooggaat.</li><li><b>Let op je KERST-FEEST RUSH:</b> die start vanzelf zodra de balk vol is. Is de balk bijna vol, bezorg je volgende cadeau dan vlak voor een lastig stuk en stuiter over stekels en zagen. Blijf wel uit het water.</li><li><b>Kies één route naar 3 sterren:</b> speel rustig zonder te vallen, of ga vol voor de tijd. Beide tegelijk hoeft niet.</li><li><b>Oefen eerst, herstart daarna:</b> na een val ga je verder bij de laatst aangeraakte lantaarn, zodat je de route rustig leert kennen. Druk daarna op R of ↻ voor een schone poging.</li></ol>'
+    '<h2 id="faq">Veelgestelde vragen</h2>'
+    '<h3>Kan ik Kerstman Rendieren Redden gratis op mijn telefoon spelen?</h3>'
+    '<p>Ja, je speelt dit kerstspel online helemaal gratis in je browser, zonder download en zonder account. Het spel werkt op zowel je telefoon als je computer, op een staand of liggend scherm. Je sterren en voortgang worden op het gebruikte apparaat bewaard.</p>'
+    '<h3>Kun je de kleur van het kerstpak veranderen?</h3>'
+    '<p>Ja, in het menu vind je de knop KERSTPAK WISSELEN. Daarmee kies je of de Kerstman een rood, oranje of blauw pak draagt tijdens zijn tocht over de daken. Het spel onthoudt je keuze, zodat je in de volgende levels in dezelfde kleur verderspeelt.</p>'
+    '<h3>Raak ik mijn cadeaus kwijt als ik val?</h3>'
+    '<p>Nee, alle cadeaus die je al hebt bezorgd blijven gewoon behouden wanneer je valt. Je start dan opnieuw bij de laatst aangeraakte lantaarn of aan het begin van het level. Alleen wanneer je het level zelf herstart met R of ↻, begint alles opnieuw, inclusief alle cadeaus.</p>'
+    '<h3>Waar vind ik meer spellen in dit genre?</h3>'
+    '<p>Kerstman Rendieren Redden is gemaakt door SpelletjesHiHi en hoort bij de genres Arcade en Behendigheid. Heb je alle 9 rendieren veilig thuisgebracht en wil je verder? Neem dan een kijkje in <a href="https://spelletjeshihi.com/categorie/arcade/">de arcadecategorie van SpelletjesHiHi</a> voor nog meer spellen direct in je browser.</p>'
+    '<p>Met de juiste timing, een slimme inzet van KERST-FEEST RUSH en oog voor de cadeauteller haal je in Kerstman Rendieren Redden stap voor stap 3 sterren in alle 9 levels. Kies je favoriete kerstpak, bezorg alle 45 cadeaus en <a href="https://spelletjeshihi.com/spel/rendieren-redden/">start het spel direct gratis in je browser</a> om alle rendieren te bevrijden!</p>'
+)
+
 ARTIKELEN = [
+    {"slug": "kerstman-rendieren-redden-tips-3-sterren", "cat": "arcade", "art": "kerst_scene",
+     "datum": "2026-12-22", "datum_nl": "22 december 2026",
+     "seo_titel": "Kerstman Rendieren Redden spelen: tips voor 3 sterren",
+     "titel": "Speelgids voor Kerstman Rendieren Redden: zo bevrijd je alle 9 rendieren",
+     "desc": "Lees hoe je in Kerstman Rendieren Redden alle 9 rendieren bevrijdt en 3 sterren haalt per level. Pak deze tips mee en speel nu gratis in je browser!",
+     "body": KR_BODY,
+     "cta": ("Klaar met de rendieren? Op SpelletjesHiHi vind je nog meer gratis spelletjes die direct in je browser werken.",
+             "Speel meer gratis spelletjes →"),
+     "bronnen": [("Kerstman Rendieren Redden – SpelletjesHiHi", KR_SPEL)]},
     {"slug": "55-man-bubble-tea-simulator", "cat": "winkel-restaurant", "art": "winkel_scene", "foto": "55man-azhe",
      "datum": "2026-12-18", "datum_nl": "18 december 2026",
      "seo_titel": "55 MAN Bubble Tea Simulator: overleef de middagdrukte",

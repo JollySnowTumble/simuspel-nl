@@ -5,6 +5,7 @@ import html, json, pathlib, re, shutil, sys
 ROOT = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 import art  # noqa: E402
+import art_kerst  # noqa: E402
 import art_rijden  # noqa: E402
 import art_winkel  # noqa: E402
 import beelden  # noqa: E402
@@ -42,7 +43,7 @@ def page(path, title, desc, body, nav="", ld=None, noindex=False, img=None):
 {f'<meta property="og:image" content="{img}">' if img else ''}
 <meta name="theme-color" content="#faf7f0">
 <link rel="icon" href="/img/logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/style.css?v=2">
+<link rel="stylesheet" href="/style.css?v=3">
 {lds}
 </head>
 <body>
@@ -102,6 +103,7 @@ def build():
         (OUT / "img" / f"{naam}.svg").write_text(getattr(art, naam)(), encoding="utf-8")
     (OUT / "img" / "stad_scene.svg").write_text(art_rijden.stad_scene(), encoding="utf-8")
     (OUT / "img" / "winkel_scene.svg").write_text(art_winkel.winkel_scene(), encoding="utf-8")
+    (OUT / "img" / "kerst_scene.svg").write_text(art_kerst.kerst_scene(), encoding="utf-8")
     beelden.download(OUT / "img" / "foto")
 
     top, rest = ARTIKELEN[0], ARTIKELEN[1:]
