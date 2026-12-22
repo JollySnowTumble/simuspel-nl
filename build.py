@@ -90,7 +90,11 @@ def minuten(a):
 def cta(a=None):
     tekst, knop = (a or {}).get("cta") or ("Zin om meteen iets te spelen? Op SpelletjesHiHi vind je gratis spelletjes die direct in je browser werken.",
                                             "Speel meer gratis spelletjes →")
-    return f'<aside class="cta"><p>{tekst}</p><a class="btn" href="{MAIN}">{knop}</a></aside>'
+    return f'<aside class="cta"><p>{tekst}</p><a class="btn" href="{(a or {}).get("speel") or MAIN}">{knop}</a></aside>'
+
+
+def speelknop(a):
+    return f'<p style="text-align:center;margin:18px 0 0"><a class="btn" href="{a["speel"]}">▶ Speel nu gratis</a></p>' if a.get("speel") else ""
 
 
 def build():
@@ -136,7 +140,7 @@ def build():
 <div class="col ahead"><p class="crumb"><a href="/">Home</a> › <a href="/categorie/{a["cat"]}/">{e(CATNAAM[a["cat"]])}</a></p>
 <span class="kicker">{e(CATNAAM[a["cat"]])}</span><h1>{e(a["titel"])}</h1><p class="dek">{e(a["desc"])}</p>
 <p class="meta">Door de redactie van {NAAM} · {e(a["datum_nl"])} · {minuten(a)} min lezen · Feiten gecheckt op {e(a["datum_nl"])}</p>
-{illu(a, lazy=False, links=True)}</div>
+{illu(a, lazy=False, links=True)}{speelknop(a)}</div>
 <div class="col"><nav class="toc" aria-label="Inhoud"><b>In dit artikel</b><ol>{toc}<li><a href="#bronnen">Bronnen</a></li></ol></nav>
 <div class="prose">{beelden.vul(a["body"])}</div>
 {cta(a)}

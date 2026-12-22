@@ -20,6 +20,7 @@ import urllib.request
 GP = "https://press.giants-software.com/img/thumbs/screenshots/"
 GIANTS = ("© GIANTS Software, persmateriaal", "https://press.giants-software.com/")
 SC = ("© Supercell, Hay Day Fan Kit", "https://fankit.supercell.com/hayday")
+KRR = ("© SpelletjesHiHi, schermafbeelding uit Kerstman Rendieren Redden", "https://spelletjeshihi.com/spel/rendieren-redden/")
 NOTICE_SC = ("Dit materiaal is niet officieel en wordt niet goedgekeurd door Supercell. Voor meer informatie over het Beleid voor fancontent, "
              'gaat u naar <a href="https://supercell.com/en/fan-content-policy/nl/">http://supercell.com/en/fan-content-policy/nl/</a>.')
 
@@ -42,6 +43,10 @@ FOTOS = {
     "55man-azhe": dict(lokaal="static/55man-azhe.jpg", w=600, h=337,
                        bron=("© Sam Aoteman, 55 MAN — Bubble Tea Simulator", "https://www.samaote.com/game/55man/"),
                        alt="Je houdt een beker bubble tea vast terwijl collega Azhe voor de koelkast in zijn neus peutert, in 55 MAN — Bubble Tea Simulator"),
+    "kerstman-level1": dict(lokaal="static/kerstman-level1.jpg", w=1200, h=675, bron=KRR,
+                            alt="De Kerstman met een zak pakjes op een besneeuwd dak in level 1 van Kerstman Rendieren Redden"),
+    "kerstman-pakje": dict(lokaal="static/kerstman-pakje.jpg", w=1200, h=675, bron=KRR,
+                           alt="Een blij kind met een bezorgd kerstpakje naast een hoge ophaalbrug in Kerstman Rendieren Redden"),
 }
 
 OK = set()

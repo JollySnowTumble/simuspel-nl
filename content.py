@@ -357,7 +357,7 @@ KR_BODY = (
         ['Pauzeren', 'Esc of P', '❚❚'],
     ])
     + '<p>Val je? Dan herstart je bij de laatst aangeraakte lantaarn of aan het begin van het level, en blijven je bezorgde cadeaus bewaard. Met R of ↻ begin je het hele level opnieuw, inclusief de cadeaus.</p>'
-    '<h2 id="gevaren">Bruggen, hendels en gevaren onderweg overwinnen</h2>'
+    '<h2 id="gevaren">Bruggen, hendels en gevaren onderweg overwinnen</h2><!--foto:kerstman-pakje-->'
     '<p>Om elk cadeau te bereiken gebruik je de omgeving slim. Duw rechtopstaande ophaalbruggen vooruit zodat ze over de gracht zakken, en haal gouden hendels over voor sluisdeuren of liften. Schuif kratten of houten sleeën op drukplaten, pak dakranden vast om omhoog te klimmen, en klim en slinger via touwen naar de overkant. Vuurwerktonnen schieten de Kerstman hoog de lucht in.</p>'
     '<p>Onderweg kom je meer gevaren tegen dan bij rustige kerstspelletjes. Pas op voor koud grachtenwater, ijsstekels, zagen, vallende ijspegels, slingers met stekels en krakend ijs. In latere levels komen daar notenkrakerpersen en rollende sneeuwballen bij. Kijk bij lastige stukken kort naar het ritme voordat je springt.</p>'
     '<h2 id="sterren">Zo haal je 3 sterren in Kerstman Rendieren Redden</h2>'
@@ -378,14 +378,14 @@ KR_BODY = (
 )
 
 ARTIKELEN = [
-    {"slug": "kerstman-rendieren-redden-tips-3-sterren", "cat": "arcade", "art": "kerst_scene",
+    {"slug": "kerstman-rendieren-redden-tips-3-sterren", "cat": "arcade", "art": "kerst_scene", "foto": "kerstman-level1", "speel": KR_SPEL + "?spelen=1",
      "datum": "2026-12-22", "datum_nl": "22 december 2026",
      "seo_titel": "Kerstman Rendieren Redden spelen: tips voor 3 sterren",
      "titel": "Speelgids voor Kerstman Rendieren Redden: zo bevrijd je alle 9 rendieren",
      "desc": "Lees hoe je in Kerstman Rendieren Redden alle 9 rendieren bevrijdt en 3 sterren haalt per level. Pak deze tips mee en speel nu gratis in je browser!",
      "body": KR_BODY,
-     "cta": ("Klaar met de rendieren? Op SpelletjesHiHi vind je nog meer gratis spelletjes die direct in je browser werken.",
-             "Speel meer gratis spelletjes →"),
+     "cta": ("Klaar om alle 9 rendieren te bevrijden? Speel Kerstman Rendieren Redden gratis, direct in je browser.",
+             "▶ Speel nu"),
      "bronnen": [("Kerstman Rendieren Redden – SpelletjesHiHi", KR_SPEL)]},
     {"slug": "55-man-bubble-tea-simulator", "cat": "winkel-restaurant", "art": "winkel_scene", "foto": "55man-azhe",
      "datum": "2026-12-18", "datum_nl": "18 december 2026",
