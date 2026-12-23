@@ -47,6 +47,9 @@ FOTOS = {
                             alt="De Kerstman met een zak pakjes op een besneeuwd dak in level 1 van Kerstman Rendieren Redden"),
     "kerstman-pakje": dict(lokaal="static/kerstman-pakje.jpg", w=1200, h=675, bron=KRR,
                            alt="Een blij kind met een bezorgd kerstpakje naast een hoge ophaalbrug in Kerstman Rendieren Redden"),
+    "wokhei-wok": dict(url="https://doghousepixels.com/assets/wok-hei.jpg", w=992, h=632,
+                       bron=("© Doghouse Pixels, schermafbeelding uit Wok Hei", "https://doghousepixels.com/wokhei/"),
+                       alt="Een wok met Char Kway Teow, garnalen en taugé boven een gasbrander op een avondmarkt in Wok Hei"),
 }
 
 OK = set()
