@@ -377,7 +377,103 @@ KR_BODY = (
     '<p>Met de juiste timing, een slimme inzet van KERST-FEEST RUSH en oog voor de cadeauteller haal je in Kerstman Rendieren Redden stap voor stap 3 sterren in alle 9 levels. Kies je favoriete kerstpak, bezorg alle 45 cadeaus en <a href="https://spelletjeshihi.com/spel/rendieren-redden/">start het spel direct gratis in je browser</a> om alle rendieren te bevrijden!</p>'
 )
 
+WH_SPEL = "https://doghousepixels.com/wokhei/"
+WH_MAKER = "https://doghousepixels.com/"
+WH_TERMS = "https://doghousepixels.com/wokhei/terms.html"
+WH_FP = "https://foundplay.io/games/wok-hei"
+
+WH_BODY = (
+    "<p>Wok Hei is een gratis 3D-kooksimulatie die je direct zonder download in je browser speelt. Je runt een eetkraam op een avondmarkt in Penang en bereidt daar lokale wokgerechten voor je gasten. "
+    "In deze gids over het Wok Hei spel lees je hoe het koken werkt, welke besturing je gebruikt en hoe je slim begint.</p>"
+    '<h2 id="wat-is-het">Wat is Wok Hei?</h2>'
+    f"<p>De volledige titel is {a_(WH_SPEL, 'Wok Hei – Night Market')}, van Jim Luong (Doghouse Pixels), een game artist uit Ontario, Canada. "
+    "Dit kookspel in je browser speelt op een avondmarkt in Penang, Maleisië, met Char Kway Teow als eerste gerecht. Sinds 18 december 2026 staat de game op Foundplay.</p>"
+    "<p>“Wok hei” is Kantonees voor “adem van de wok”: het rokerige aroma dat ontstaat bij roerbakken op heel hoog vuur.</p>"
+    '<h2 id="zo-speel-je">Zo speel je het Wok Hei spel</h2>'
+    "<h3>Een gerecht koken</h3>"
+    "<p>Elke bestelling volgt vaste stappen:</p><ol>"
+    "<li>Kies een gerecht in het <b>Recipe book</b> (receptenboek).</li>"
+    "<li>Klik op <b>Light burner</b> (brander aansteken).</li>"
+    "<li>Voeg olie toe en verdeel die over de wok.</li>"
+    "<li>Voeg de ingrediënten toe en stel het vuur in.</li>"
+    "<li>Gebruik <b>Stir</b> (roeren) en <b>toss</b> (opschudden) tot het gerecht klaar is.</li>"
+    "<li>Klik op <b>Serve</b> (serveren).</li></ol>"
+    "<p>Klanten hebben soms extra wensen, zoals Extra egg (extra ei). Klik je te vroeg op Serve, dan verschijnt “Serve this dish early?” (dit gerecht te vroeg serveren?). "
+    "Je kiest dan Keep cooking (doorkoken) of Serve anyway (toch serveren). De bon toont achteraf de gerechtprijs en fooi.</p>"
+    "<h3>Nieuwe gerechten vrijspelen</h3>"
+    "<p>De Wok Hei game telt 15 gerechten. Char Kway Teow is het uitleggerecht; Maggi Goreng en Nasi Goreng Kampung vereisen geen bord. "
+    "De andere 12 speel je vrij door borden te kopen met R, virtuele valuta die niet inwisselbaar is voor echt geld.</p>"
+    "<p>Zo kosten Hokkien Mee 30 R (Celadon Plate), Egg Fried Rice 40 R, Beef Hor Fun 50 R, Char Koay Kak 60 R, Nasi Goreng Pattaya 70 R, Kangkung Belacan 75 R, "
+    "Sang Har Mee 100 R, Oyster Omelette 120 R en Chilli Crab 150 R. Salted Egg Prawns en Hokkien Delight kosten elk 80 R en Pad Thai 90 R.</p>"
+    "<h3>Je kraam uitbreiden</h3>"
+    "<p>In dit streetfoodspel stijgt je kraamniveau met het aantal bestellingen: Roadside cart (0), Night market stall (5), Kopitiam (15), Neighbourhood favourite (30), "
+    "Famous hawker stall (50), Wok Hei legend (100) en Osmanthus Pavilion (200). De winkel verkoopt ook eetstokjes en spatels.</p>"
+    "<p>Elk gerecht kent vijf doelen voor Recipe mastery (receptbeheersing): één betaalde bestelling, juist vuur en techniek tegelijk, drie keer goed afronden, "
+    "alle vijf de verzoeken vervullen en vijf sterren in één bestelling.</p>"
+    '<h2 id="besturing">Besturing</h2>'
+    "<h3>Besturing op de computer</h3>"
+    "<p>Op de computer bestuur je dit kookspel met toetsenbord en muis:</p><ul>"
+    "<li><b>Space (spatiebalk):</b> naar de gele knop van de volgende stap.</li>"
+    "<li><b>S:</b> roeren.</li><li><b>T:</b> wok opschudden.</li>"
+    "<li><b>Pijltje omhoog/omlaag:</b> vuur regelen.</li><li><b>Pijltje links/rechts:</b> beeld draaien.</li>"
+    "<li><b>1–5:</b> camera kiezen.</li><li><b>Scrollwiel:</b> zoomen.</li>"
+    "<li><b>Home:</b> beeld resetten.</li><li><b>R:</b> Recipe book openen.</li></ul>"
+    "<h3>Besturing op een touchscreen</h3>"
+    "<p>Het Wok Hei spel heeft ook aanraakbediening, al kan de werking per telefoon verschillen. Zo werkt het:</p><ul>"
+    "<li><b>Tik op de gele knop:</b> volgende stap.</li><li><b>Slepen in de wok of Stir vasthouden:</b> roeren.</li>"
+    "<li><b>Omhoog vegen vanuit de wok:</b> opschudden.</li><li><b>Heat-balk (hitte) verslepen:</b> vuur regelen.</li>"
+    "<li><b>Knijpen met twee vingers:</b> zoomen.</li><li><b>Twee keer tikken:</b> beeld resetten.</li></ul>"
+    '<h2 id="tips">Tips voor beginners</h2><ul>'
+    "<li><b>Laat de beginhulp aanstaan.</b> Guided cooking (begeleid koken) op “Auto” helpt bij de eerste drie gerechten. Met Hints (aanwijzingen) zet je tips per gerecht aan of uit.</li>"
+    "<li><b>Stem vuur en garing af.</b> Hoog vuur bij het laatste roeren en opschudden geeft vaak wok hei; zeevruchten gaan meestal eerst op middelhoog vuur. Garnalen moeten roze zijn voor je serveert.</li>"
+    "<li><b>Lees klantwensen vooraf.</b> Gasten vragen soms om extra’s zoals Extra egg, dus check dat voor je kookt.</li>"
+    "<li><b>Gebruik Discard (weggooien) bij fouten.</b> Je herstart met een lege wok zonder geld of voortgang te verliezen.</li>"
+    "<li><b>Zet bij vastlopers Compatibility mode (compatibiliteitsmodus) aan.</b> Je vindt deze optie in Settings (instellingen).</li>"
+    "<li><b>Pas op met Start over (opnieuw beginnen).</b> Die knop wist alle gastvoortgang en kan niet ongedaan worden gemaakt.</li></ul>"
+    '<h2 id="voor-en-nadelen">Voor- en nadelen</h2>'
+    + tabel(["Voordelen", "Nadelen"], [
+        ["Gratis in je browser zonder download", "Alleen Engels, geen Nederlandse versie"],
+        ["15 gerechten en 7 kraamniveaus", "Gastvoortgang blijft lokaal in één browser"],
+        ["Begeleide start en optionele hints", "Werking op telefoon kan per toestel verschillen"]])
+    + '<h2 id="faq">Veelgestelde vragen</h2>'
+    "<h3>Is Wok Hei gratis?</h3>"
+    "<p>Ja, dit gratis kookspelletje speel je zonder betaling en ook als gast. De munt R is virtueel en niet inwisselbaar voor echt geld. "
+    "Het optionele pakket First Flame is een eenmalige aankoop met negen decoratieve voorwerpen.</p>"
+    "<h3>Moet ik iets downloaden?</h3>"
+    "<p>Nee, je hoeft niets te downloaden. Wok Hei is een 3D-kooksimulatie die direct in je browser draait. "
+    "Je opent de spelpagina van Doghouse Pixels en kunt zonder account meteen als gast beginnen met koken.</p>"
+    "<h3>Kan ik Wok Hei op mijn telefoon spelen?</h3>"
+    "<p>Ja, de game heeft aanraakbediening, al kan de werking per telefoon verschillen. "
+    "Je kunt tikken op de gele knop, slepen om te roeren en omhoog vegen om de wok op te schudden.</p>"
+    "<h3>Is er een Nederlandse versie?</h3>"
+    "<p>Nee, er is geen Nederlandse versie en de interface is Engels. "
+    "Gerechten en knoppen zoals Recipe book en Serve staan in het Engels, al helpen Guided cooking op Auto en Hints tijdens het spelen.</p>"
+    "<h3>Hoeveel gerechten kun je koken?</h3>"
+    "<p>Je kunt 15 gerechten koken in het spel Wok Hei. Char Kway Teow is het uitleggerecht, Maggi Goreng en Nasi Goreng Kampung vragen geen bord "
+    "en de andere 12 speel je vrij door borden te kopen met R.</p>"
+    "<h3>Hoe bewaar ik mijn voortgang?</h3>"
+    "<p>Als gast blijft je voortgang bewaard in je huidige browser. Wis je je browsergegevens of speel je in een privévenster, dan kun je die voortgang kwijtraken. "
+    "Voor cloudopslag maak je een account aan met je e-mailadres. Start over wist je gastvoortgang definitief.</p>"
+    "<h3>Wat betekent wok hei?</h3>"
+    "<p>Wok hei is een Kantonese term, vaak vertaald als “adem van de wok”. Het staat voor het rokerige aroma dat ontstaat bij roerbakken op heel hoog vuur. "
+    "In de game bereik je dit vaak tijdens het laatste roeren en opschudden.</p>"
+    '<h2 id="tot-slot">Tot slot</h2>'
+    "<p>Met Wok Hei kook je gratis in je browser op een avondmarkt in Penang, van Char Kway Teow tot Chilli Crab. "
+    "Met de stappen, besturing en tips hierboven start je goed. Zin in nog een horecaspel? Bekijk ook onze gids over "
+    '<a href="/artikel/55-man-bubble-tea-simulator/">55 MAN Bubble Tea Simulator</a>.</p>'
+)
+
 ARTIKELEN = [
+    {"slug": "wok-hei-spel", "cat": "winkel-restaurant", "art": "winkel_scene", "foto": "wokhei-wok", "speel": WH_SPEL,
+     "datum": "2026-12-23", "datum_nl": "23 december 2026",
+     "seo_titel": "Wok Hei Spel: Uitleg, Besturing En Tips Voor Beginners",
+     "titel": "Wok Hei Spel: Complete Gids Voor Je Eigen Kraam In Penang",
+     "desc": "Ontdek het Wok Hei spel in je browser. Leer stap voor stap koken, bekijk de besturing en lees handige tips voor je kraam in Penang. Lees nu verder!",
+     "body": WH_BODY,
+     "cta": ("Klaar om je eigen wokkraam te openen? Speel Wok Hei gratis, direct in je browser op de site van de maker.",
+             "▶ Speel nu"),
+     "bronnen": [("Spelpagina Wok Hei (v49) – Doghouse Pixels", WH_SPEL), ("Doghouse Pixels", WH_MAKER),
+                 ("Voorwaarden van Wok Hei", WH_TERMS), ("Wok Hei – Foundplay", WH_FP)]},
     {"slug": "kerstman-rendieren-redden-tips-3-sterren", "cat": "arcade", "art": "kerst_scene", "foto": "kerstman-level1", "speel": KR_SPEL + "?spelen=1",
      "datum": "2026-12-22", "datum_nl": "22 december 2026",
      "seo_titel": "Kerstman Rendieren Redden spelen: tips voor 3 sterren",
